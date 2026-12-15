@@ -221,3 +221,49 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# ==========================================
+# Speech Disorders Analysis Project
+# ==========================================
+
+# Raw dataset (TORGO)
+data/raw/
+
+# Processed audio
+data/processed/
+
+# Generated metadata
+data/metadata/
+
+# Generated results
+results/
+
+# Audio files
+*.wav
+*.flac
+*.mp3
+
+# Dataset archives
+*.zip
+*.rar
+*.7z
+
+# Trained machine learning models
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# Operating system files
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+data/processed_v1/
+# Experimental audio files
+data/experiments/

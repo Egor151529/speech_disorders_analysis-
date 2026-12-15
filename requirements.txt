@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+soundfile
+librosa
+noisereduce
+opensmile
+praat-parselmouth
+matplotlib
+seaborn
+scikit-learn
+tqdm
+jupyter
+ipykernel
